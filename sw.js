@@ -1,6 +1,6 @@
 /* UE Campus Hub service worker: caches the app so it opens offline once installed.
    Only runs when the app is hosted over https (for example on GitHub Pages). */
-const CACHE = 'uecampushub-v4';
+const CACHE = 'uecampushub-v5';
 const FILES = ['./', 'index.html', 'css/app.css', 'icon.svg', 'manifest.webmanifest',
   'js/data.js', 'js/store.js', 'js/ui.js', 'js/app.js',
   'js/modules/today.js', 'js/modules/notifications.js', 'js/modules/whoToAsk.js', 'js/modules/requests.js',
